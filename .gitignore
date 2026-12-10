@@ -296,3 +296,4 @@ pyrightconfig.json
 pyvenv.cfg
 pip-selfcheck.json
 /data/
+.idea/
